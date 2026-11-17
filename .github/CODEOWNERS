@@ -8,35 +8,35 @@
 
 # Default owners for everything in the repo
 # These owners will be requested for review unless a later match takes precedence
-*       @YOUR_USERNAME
+*       @kvnloo
 
 # Documentation
-*.md    @YOUR_USERNAME
-/docs/  @YOUR_USERNAME
+*.md    @kvnloo
+/docs/  @kvnloo
 
 # Community health files
-/CODE_OF_CONDUCT.md   @YOUR_USERNAME
-/CONTRIBUTING.md      @YOUR_USERNAME
-/SECURITY.md          @YOUR_USERNAME
+/CODE_OF_CONDUCT.md   @kvnloo
+/CONTRIBUTING.md      @kvnloo
+/SECURITY.md          @kvnloo
 
 # GitHub configuration
-/.github/             @YOUR_USERNAME
+/.github/             @kvnloo
 
 # Claude configuration
-/.claude/             @YOUR_USERNAME
-/CLAUDE.md            @YOUR_USERNAME
+/.claude/             @kvnloo
+/CLAUDE.md            @kvnloo
 
 # Specific .claude subdirectories (if you have specialized owners)
-/.claude/commands/    @YOUR_USERNAME
-/.claude/rules/       @YOUR_USERNAME
-/.claude/helpers/     @YOUR_USERNAME
+/.claude/commands/    @kvnloo
+/.claude/rules/       @kvnloo
+/.claude/helpers/     @kvnloo
 
 # Scripts (require careful review for security)
-/scripts/             @YOUR_USERNAME
-*.sh                  @YOUR_USERNAME
+/scripts/             @kvnloo
+*.sh                  @kvnloo
 
 # PM System
-/.claude/prds/        @YOUR_USERNAME
+/.claude/prds/        @kvnloo
 # Note: .claude/epics/ is gitignored
 
 # Research and analysis
